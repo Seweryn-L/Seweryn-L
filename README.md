@@ -28,4 +28,10 @@ dtypes: curiosity(1), coffee(∞)
   <img src="assets/stack.svg" alt="Tech stack: Python, pandas, scikit-learn, XGBoost, Spark, SQL, Kafka, HDFS, R, Streamlit, Shiny, Git, Linux" width="100%"/>
 </p>
 
+### 📫 `contact.to_csv()`
+
+<p>
+  <a href="https://www.linkedin.com/in/seweryn-lipski-2b7248313/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge" alt="LinkedIn"/></a>
+</p>
+
 <sub>Always open to talk about data, pipelines and interesting datasets.</sub>
