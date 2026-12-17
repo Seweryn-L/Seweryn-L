@@ -32,6 +32,7 @@ dtypes: curiosity(1), coffee(∞)
 
 <p>
   <a href="https://www.linkedin.com/in/seweryn-lipski-2b7248313/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:seweryn.lipski1421@gmail.com"><img src="https://img.shields.io/badge/seweryn.lipski1421%40gmail.com-0b1020?style=for-the-badge&logo=gmail&logoColor=a371f7" alt="Email: seweryn.lipski1421@gmail.com"/></a>
 </p>
 
 <sub>Always open to talk about data, pipelines and interesting datasets.</sub>
