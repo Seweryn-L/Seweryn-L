@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="406" viewBox="0 0 1000 406" role="img" aria-label="Tech stack">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .lbl { font-size: 14px; fill: #c9d1d9; }
+    .ttl { font-size: 14px; fill: #39d0d8; }
+  </style>
+  <rect width="1000" height="406" rx="14" fill="#0b1020"/>
+  <text x="40" y="44" class="mono ttl">&gt;&gt;&gt; stack.plot(kind="barh")  # tools I work with</text>
+  <text x="314" y="86" text-anchor="end" class="mono lbl">Python</text>
+  <rect x="330" y="72" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="72" width="570" height="18" rx="4" fill="#39d0d8" opacity="0.9"><animate attributeName="width" from="0" to="570" begin="0.00s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="120" text-anchor="end" class="mono lbl">pandas / NumPy</text>
+  <rect x="330" y="106" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="106" width="528" height="18" rx="4" fill="#39d0d8" opacity="0.9"><animate attributeName="width" from="0" to="528" begin="0.15s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="154" text-anchor="end" class="mono lbl">scikit-learn / XGBoost</text>
+  <rect x="330" y="140" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="140" width="504" height="18" rx="4" fill="#a371f7" opacity="0.9"><animate attributeName="width" from="0" to="504" begin="0.30s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="188" text-anchor="end" class="mono lbl">Apache Spark (MLlib, Streaming)</text>
+  <rect x="330" y="174" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="174" width="480" height="18" rx="4" fill="#a371f7" opacity="0.9"><animate attributeName="width" from="0" to="480" begin="0.45s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="222" text-anchor="end" class="mono lbl">SQL / PostgreSQL</text>
+  <rect x="330" y="208" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="208" width="444" height="18" rx="4" fill="#3fb950" opacity="0.9"><animate attributeName="width" from="0" to="444" begin="0.60s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="256" text-anchor="end" class="mono lbl">Apache Kafka / HDFS</text>
+  <rect x="330" y="242" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="242" width="396" height="18" rx="4" fill="#3fb950" opacity="0.9"><animate attributeName="width" from="0" to="396" begin="0.75s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="290" text-anchor="end" class="mono lbl">R</text>
+  <rect x="330" y="276" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="276" width="372" height="18" rx="4" fill="#f78166" opacity="0.9"><animate attributeName="width" from="0" to="372" begin="0.90s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="324" text-anchor="end" class="mono lbl">Streamlit / Shiny</text>
+  <rect x="330" y="310" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="310" width="348" height="18" rx="4" fill="#f78166" opacity="0.9"><animate attributeName="width" from="0" to="348" begin="1.05s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+  <text x="314" y="358" text-anchor="end" class="mono lbl">Git / Linux</text>
+  <rect x="330" y="344" width="600" height="18" rx="4" fill="#161f36"/>
+  <rect x="330" y="344" width="420" height="18" rx="4" fill="#8b949e" opacity="0.9"><animate attributeName="width" from="0" to="420" begin="1.20s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+</svg>
